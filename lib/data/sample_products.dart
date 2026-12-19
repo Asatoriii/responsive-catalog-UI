@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: 1,
+    name: 'Notebook',
+    price: 85.00,
+    category: 'Stationery',
+    imagePath: 'assets/images/notebook.jpg',
+    description: 'A simple notebook for taking notes, writing ideas, and organizing school activities.',
+  ),
+  Product(
+    id: 2,
+    name: 'Ballpoint Pen',
+    price: 25.00,
+    category: 'Writing',
+    imagePath: 'assets/images/pen.jpg',
+    description: 'A reliable ballpoint pen for everyday writing and school activities.',
+  ),
+  Product(
+    id: 3,
+    name: 'Backpack',
+    price: 650.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/backpack.jpg',
+    description: 'A spacious backpack for carrying books, notebooks, and other school essentials.',
+  ),
+  Product(
+    id: 4,
+    name: 'Calculator',
+    price: 350.00,
+    category: 'Electronics',
+    imagePath: 'assets/images/calculator.jpg',
+    description: 'A useful calculator for solving mathematical problems and completing schoolwork.',
+  ),
+  Product(
+    id: 5,
+    name: 'Highlighter Set',
+    price: 120.00,
+    category: 'Stationery',
+    imagePath: 'assets/images/highlighter.jpg',
+    description: 'A colorful highlighter set for marking important information in notes.',
+  ),
+  Product(
+    id: 6,
+    name: 'Pencil Set',
+    price: 45.00,
+    category: 'Writing',
+    imagePath: 'assets/images/pencil.jpg',
+    description: 'A practical pencil set for writing, sketching, and drawing.',
+  ),
+  Product(
+    id: 7,
+    name: 'Ruler',
+    price: 30.00,
+    category: 'Stationery',
+    imagePath: 'assets/images/ruler.jpg',
+    description: 'A measuring ruler for drawing straight lines and measuring objects.',
+  ),
+  Product(
+    id: 8,
+    name: 'Water Bottle',
+    price: 180.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/waterbottle.jpg',
+    description: 'A reusable water bottle for staying hydrated throughout the day.',
+  ),
+];
