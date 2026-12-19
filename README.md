@@ -23,20 +23,6 @@ The application uses LayoutBuilder to determine the available screen width.
 | 840 px and above | Three-column GridView.builder |
 
 
-## Screenshots
-
-### Two-Column Grid
-![Two Column Grid](screenshots/Two-column Grid.png)
-
-### Three-Column Grid
-![Three Column Grid](screenshots/Three-column grid.png)
-
-### Product Details
-![Product Details](screenshots/Detail screen.png)
-
-### Dark Mode
-![Dark Mode](screenshots/Dark mode.png)
-
 ## How to Run
 
 1. Clone the repository.
