@@ -25,20 +25,17 @@ The application uses LayoutBuilder to determine the available screen width.
 
 ## Screenshots
 
-### Mobile List
-![Mobile List](screenshots/01_mobile_list.png)
-
 ### Two-Column Grid
-![Two Column Grid](screenshots/02_two_column_grid.png)
+![Two Column Grid](screenshots/Two-column Grid.png)
 
 ### Three-Column Grid
-![Three Column Grid](screenshots/03_three_column_grid.png)
+![Three Column Grid](screenshots/Three-column grid.png)
 
 ### Product Details
-![Product Details](screenshots/04_product_details.png)
+![Product Details](screenshots/Detail screen.png)
 
 ### Dark Mode
-![Dark Mode](screenshots/05_dark_mode.png)
+![Dark Mode](screenshots/Dark mode.png)
 
 ## How to Run
 
